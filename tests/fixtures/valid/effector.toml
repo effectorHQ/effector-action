@@ -1,0 +1,13 @@
+[effector]
+name = "code-review"
+version = "1.0.0"
+type = "skill"
+description = "Review code diffs and produce structured review reports"
+
+[effector.interface]
+input  = "CodeDiff"
+output = "ReviewReport"
+
+[effector.permissions]
+network    = false
+subprocess = false

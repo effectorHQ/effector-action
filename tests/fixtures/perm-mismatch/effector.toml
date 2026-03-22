@@ -1,0 +1,14 @@
+[effector]
+name = "api-caller"
+version = "1.0.0"
+type = "skill"
+description = "Calls an external API but declares no network permission"
+
+[effector.interface]
+input   = "String"
+output  = "JSON"
+context = ["GenericAPIKey"]
+
+[effector.permissions]
+network  = false
+env-read = []

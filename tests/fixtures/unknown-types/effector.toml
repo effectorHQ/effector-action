@@ -1,0 +1,13 @@
+[effector]
+name = "magic-tool"
+version = "1.0.0"
+type = "skill"
+description = "A tool with non-standard types for testing"
+
+[effector.interface]
+input  = "MagicInput"
+output = "MagicOutput"
+context = ["WizardCredentials"]
+
+[effector.permissions]
+network = false

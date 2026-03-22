@@ -1,0 +1,37 @@
+name: 'Effector Validate'
+description: 'Validate effector.toml manifests — schema, types, and permissions'
+author: 'effectorHQ'
+
+branding:
+  icon: 'shield'
+  color: 'red'
+
+inputs:
+  path:
+    description: 'Directory to search for effector.toml files'
+    required: false
+    default: '.'
+  fail-on-warnings:
+    description: 'Fail the action on warnings (not just errors)'
+    required: false
+    default: 'false'
+  glob:
+    description: 'Glob pattern override for file discovery'
+    required: false
+    default: ''
+  json:
+    description: 'Output results as JSON'
+    required: false
+    default: 'false'
+
+outputs:
+  errors:
+    description: 'Number of errors found'
+  warnings:
+    description: 'Number of warnings found'
+  files-checked:
+    description: 'Number of effector.toml files checked'
+
+runs:
+  using: 'node20'
+  main: 'dist/index.js'
