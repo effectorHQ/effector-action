@@ -1,7 +1,7 @@
 # effector-action
 
 [![CI](https://github.com/effectorHQ/effector-action/actions/workflows/test.yml/badge.svg)](https://github.com/effectorHQ/effector-action/actions/workflows/test.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: Apache 2.0](https://img.shields.io/badge/license-Apache-2.0-blue.svg)](LICENSE)
 
 GitHub Action that validates `effector.toml` manifests in your repository. Checks schema, types, and permission consistency — posts inline annotations on pull requests.
 
@@ -46,8 +46,9 @@ jobs:
 
 ## License
 
-[MIT](./LICENSE)
+[Apache-2.0](./LICENSE)
 
+This project is currently licensed under the Apache 2.0 License 。
 ---
 
 <sub>Part of <a href="https://github.com/effectorHQ">effectorHQ</a>. We build hands for AI that moves first.</sub>
